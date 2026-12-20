@@ -1,0 +1,6 @@
+department,cost_usd,cost_rank,pct_of_total
+ICU,67441.0,1,26.5
+Surgery,52675.0,2,20.7
+Radiology,49101.0,3,19.3
+General Ward,48430.0,4,19.1
+Emergency,36462.0,5,14.3
