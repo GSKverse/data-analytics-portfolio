@@ -1,0 +1,7 @@
+device_type,devices,failures,mtbf_hours,availability_pct,total_cost_usd
+Infusion Pump,34,98,3032.0,99.77,44318.0
+Patient Monitor,29,57,4448.0,99.79,39955.0
+Ventilator,22,34,5652.0,99.72,57051.0
+Ultrasound,19,19,8737.0,99.74,56730.0
+X-Ray,10,10,8738.0,99.75,30142.0
+CT Scanner,6,4,13104.0,99.73,25914.0
