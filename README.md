@@ -1,5 +1,7 @@
 # 🏥 Medical Equipment Reliability Analytics
 
+[![Analytics pipeline](https://github.com/GSKverse/data-analytics-portfolio/actions/workflows/analysis.yml/badge.svg)](https://github.com/GSKverse/data-analytics-portfolio/actions/workflows/analysis.yml)
+
 **SQL · Python · Power BI · Tableau** | part of [Sravan Kumar Gudipudi's portfolio](https://github.com/GSKverse)
 
 An end-to-end analytics project on hospital medical-equipment maintenance: it measures how
@@ -111,7 +113,8 @@ cd python && python analysis.py     # runs SQL, writes outputs/ and images/
 ├── python/          generate_data.py, analysis.py, svgchart.py
 ├── outputs/         KPI result tables (CSV)
 ├── images/          charts used in this README
-└── dashboards/      Power BI DAX and Tableau calculated fields
+├── dashboards/      Power BI DAX and Tableau calculated fields
+└── .github/workflows/  CI: rebuilds data, KPIs and charts on every push
 ```
 
 ---
