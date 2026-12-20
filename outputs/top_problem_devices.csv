@@ -1,0 +1,11 @@
+equipment_id,device_type,department,install_year,breakdowns,downtime_hours,repair_cost_usd
+EQ0076,Infusion Pump,Surgery,2013,7,38.4,2034.0
+EQ0078,Ventilator,Surgery,2024,6,79.5,6854.0
+EQ0085,Infusion Pump,General Ward,2018,6,26.2,3299.0
+EQ0089,Infusion Pump,ICU,2018,6,28.5,2236.0
+EQ0041,Patient Monitor,Emergency,2024,5,36.1,2670.0
+EQ0037,Infusion Pump,Radiology,2012,5,17.8,2139.0
+EQ0050,Infusion Pump,Radiology,2012,5,23.0,2113.0
+EQ0038,Patient Monitor,Surgery,2014,5,35.2,1506.0
+EQ0009,Infusion Pump,Surgery,2012,5,24.8,1446.0
+EQ0118,Ultrasound,General Ward,2012,4,83.1,10680.0
